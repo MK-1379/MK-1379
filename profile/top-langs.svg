@@ -134,21 +134,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 38.77%
+        TypeScript 38.76%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f7523f" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Blade 22.79%
+        Blade 22.81%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#4F5D95" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PHP 22.25%
+        PHP 22.24%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
@@ -173,8 +173,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="38.77"
-          d="M 153.41454561720045 159.80255084385757 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="38.76"
+          d="M 153.44164143704424 159.77945295738562 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
           stroke="#3178c6"
           fill="none"
           stroke-width="12">
@@ -184,8 +184,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="22.79"
-          d="M 79.03234935493671 159.03138396291607 A 56.66666666666667 56.66666666666667 0 0 0 153.41454561720045 159.80255084385757"
+          size="22.81"
+          d="M 79.0057382484785 159.00772926305433 A 56.66666666666667 56.66666666666667 0 0 0 153.44164143704424 159.77945295738562"
           stroke="#f7523f"
           fill="none"
           stroke-width="12">
@@ -195,8 +195,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="22.25"
-          d="M 68.4623542431854 86.8764774277491 A 56.66666666666667 56.66666666666667 0 0 0 79.03234935493671 159.03138396291607"
+          size="22.24"
+          d="M 68.4623542431854 86.8764774277491 A 56.66666666666667 56.66666666666667 0 0 0 79.0057382484785 159.00772926305433"
           stroke="#4F5D95"
           fill="none"
           stroke-width="12">
