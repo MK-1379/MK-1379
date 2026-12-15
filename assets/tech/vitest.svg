@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Vitest">
+  <rect x=".75" y=".75" width="86.5" height="86.5" rx="16" fill="#1d1636" stroke="#6d4bd0" stroke-opacity=".55" stroke-width="1.5"/>
+  <path transform="translate(24 14) scale(1.6667)" fill="#b79dfc" d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/>
+  <text x="44" y="73" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#edebfa">Vitest</text>
+</svg>
