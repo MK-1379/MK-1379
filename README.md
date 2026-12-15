@@ -1,25 +1,72 @@
-## Mario Díaz González · Junior Frontend Developer
+<p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp">
+  <img src="assets/header-dark.webp" alt="Mario Díaz González, Junior Frontend Developer from Logroño, Spain" width="100%">
+</picture>
+</p>
 
-2nd-year Web Application Development (DAW) student from Logroño, Spain. I build modern, responsive and accessible interfaces with **React, TypeScript and Vue**.
+2nd-year Web Application Development (DAW) student. I build modern, responsive and accessible interfaces with **React, TypeScript and Vue**, and I can connect them to a Node.js backend.
 
-- 💼 Frontend internship at **[Globant GUT](https://www.globant.com/es/gut-network)** (Vue, TypeScript, Tailwind CSS)
-- 📊 **[LoLStats](https://lolstats-mk.duckdns.org)**: League of Legends stats dashboard with charts and per-match scoreboards, synced with the Riot API every 30 minutes
-- 🎵 **[Kumafy](https://mk-1379.github.io/kumafy/)**: music player (Electron + web demo) with a Web Audio visualizer and 59 Vitest tests
-- 🌐 **[Portfolio](https://mk-1379.github.io)**: built with Vue, TypeScript and Tailwind CSS, with an interactive 3D desk made in Three.js
-- 📚 Currently learning: Next.js, Laravel and Angular
+- **Experience:** frontend internship at [Globant GUT](https://www.globant.com/es/gut-network) with Vue, TypeScript and Tailwind CSS
+- **Currently learning:** Next.js, Laravel and Angular
+- **English:** B2 (Cambridge B2 First)
 
-## 💻 Tech Stack
+<p>
+  <a href="https://mk-1379.github.io"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mario-d%C3%ADaz-gonz%C3%A1lez-561a99234/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lolstats-mk.duckdns.org"><img src="assets/lolstats.webp" alt="LoLStats dashboard with ranks and match history" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>LoLStats</h3>
+      <p>League of Legends stats dashboard synced with the Riot API every 30 minutes: scoreboards, charts, champion builds and an AI coach.</p>
+      <p><sub>React · TypeScript · Node.js · MySQL · Docker</sub></p>
+      <p><a href="https://lolstats-mk.duckdns.org"><b>Live demo</b></a> · <a href="https://github.com/MK-1379/lol-stats">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mk-1379.github.io/kumafy/"><img src="assets/kumafy.webp" alt="Two views of the Kumafy music player" width="100%"></a>
+      <h3>Kumafy</h3>
+      <p>Desktop music player with a live audio visualizer, local files and media keys. It also runs in the browser.</p>
+      <p><sub>JavaScript · Electron · Web Audio API · Vitest</sub></p>
+      <p><a href="https://mk-1379.github.io/kumafy/"><b>Live demo</b></a> · <a href="https://github.com/MK-1379/kumafy">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mk-1379.github.io"><img src="assets/portfolio.webp" alt="Portfolio home page with a 3D desk" width="100%"></a>
+      <h3>Portfolio</h3>
+      <p>My bilingual portfolio (ES/EN), with an interactive 3D desk you can explore.</p>
+      <p><sub>Vue · TypeScript · Tailwind CSS · Three.js</sub></p>
+      <p><a href="https://mk-1379.github.io"><b>Live demo</b></a> · <a href="https://github.com/MK-1379/MK-1379.github.io">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
 
 **Frontend**
 
-![React.js](https://img.shields.io/badge/React.js-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff) ![Three.js](https://img.shields.io/badge/Three.js-%23000000.svg?style=flat&logo=threedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=HTML5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)
+![React](https://img.shields.io/badge/React-2a1f4d?style=flat-square&logo=react&logoColor=c4b5fd) ![TypeScript](https://img.shields.io/badge/TypeScript-2a1f4d?style=flat-square&logo=typescript&logoColor=c4b5fd) ![Vue.js](https://img.shields.io/badge/Vue.js-2a1f4d?style=flat-square&logo=vuedotjs&logoColor=c4b5fd) ![JavaScript](https://img.shields.io/badge/JavaScript-2a1f4d?style=flat-square&logo=javascript&logoColor=c4b5fd) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2a1f4d?style=flat-square&logo=tailwindcss&logoColor=c4b5fd) ![Three.js](https://img.shields.io/badge/Three.js-2a1f4d?style=flat-square&logo=threedotjs&logoColor=c4b5fd) ![Bootstrap](https://img.shields.io/badge/Bootstrap-2a1f4d?style=flat-square&logo=bootstrap&logoColor=c4b5fd) ![HTML5](https://img.shields.io/badge/HTML5-2a1f4d?style=flat-square&logo=html5&logoColor=c4b5fd) ![CSS](https://img.shields.io/badge/CSS-2a1f4d?style=flat-square&logo=css&logoColor=c4b5fd)
 
 **Backend**
 
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-2e2e2e?logo=laravel) ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2a1f4d?style=flat-square&logo=nodedotjs&logoColor=c4b5fd) ![MySQL](https://img.shields.io/badge/MySQL-2a1f4d?style=flat-square&logo=mysql&logoColor=c4b5fd) ![Prisma](https://img.shields.io/badge/Prisma-2a1f4d?style=flat-square&logo=prisma&logoColor=c4b5fd) ![Laravel](https://img.shields.io/badge/Laravel-2a1f4d?style=flat-square&logo=laravel&logoColor=c4b5fd) ![PHP](https://img.shields.io/badge/PHP-2a1f4d?style=flat-square&logo=php&logoColor=c4b5fd) ![Java](https://img.shields.io/badge/Java-2a1f4d?style=flat-square&logo=openjdk&logoColor=c4b5fd)
 
-**Testing & tools**
+**Testing and DevOps**
 
-![Vitest](https://img.shields.io/badge/Vitest-%236E9F18.svg?style=flat&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMy45OTYgNy40NjJjLS4wNTYuODM3LS4yNTcgMi4xMzUtLjcxNiAzLjg1LS45OTUgMy43MTUtNC4yNyAxMC44NzQtMTAuNDIgOS4yMjctNi4xNS0xLjY1LTUuNDA3LTkuNDg3LTQuNDEyLTEzLjIwMS40Ni0xLjcxNi45MzQtMi45NCAxLjMwNS0zLjY5NC40Mi0uODUzLjg0Ni0uMjg5IDEuODE1LjUyMy42ODQuNTczIDIuNDEgMS43OTEgNS4wMTEgMi40ODggMi42MDEuNjk3IDQuNzA2LjUwNiA1LjU4My4zNTIgMS4yNDUtLjIxOSAxLjg5Ny0uNDk0IDEuODM0LjQ1NVptLTkuODA3IDMuODYzcy0uMTI3LTEuODE5LTEuNzczLTIuMjg2Yy0xLjY0NC0uNDY3LTIuNjEzIDEuMDQtMi42MTMgMS4wNFptNC4wNTggNC41MzktNy43NjktMi4xNzJzLjQ0NiAyLjMwNiAzLjMzOCAzLjE1M2MyLjg2Mi44MzYgNC40My0uOTggNC40My0uOTgxWm0yLjcwMS0yLjUxcy0uMTMtMS44MTgtMS43NzMtMi4yODZjLTEuNjQ0LS40NjktMi42MTIgMS4wMzgtMi42MTIgMS4wMzhaTTguNTcgMTguMjNjLTQuNzQ5IDEuMjc5LTcuMjYxLTQuMjI0LTguMDIxLTcuMDhDLjE5NyA5LjgzMS4wNDQgOC44MzIuMDAzIDguMTg4Yy0uMDQ3LS43My40NTUtLjUyIDEuNDE1LS4zNTQuNjc3LjExOCAyLjMuMjYxIDQuMzA4LS4yOGExMS4yOCAxMS4yOCAwIDAgMCAyLjQxLS45NTZjLS4wNTguMTk3LS4xMTQuNC0uMTcuNjEtLjQzMyAxLjYxOC0uODI3IDQuMDU1LS42MzIgNi40MjYtMS45NzYuNzMyLTIuMjY3IDIuNDIzLTIuMjY3IDIuNDIzbDIuNTI0LS43MTVjLjIyNyAxLjAwMi42IDEuOTg3IDEuMTUgMi44MzhhNS45MTQgNS45MTQgMCAwIDEtLjE3MS4wNDlabS00LjE4OC02LjI5OGMxLjI2NS0uMzMzIDEuMzYzLTEuNjMxIDEuMzYzLTEuNjMxbC0zLjM3NC44ODhzLjc0NSAxLjA3NiAyLjAxLjc0M1oiLz48L3N2Zz4%3D) ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?logo=insomnia&logoColor=white) ![Warp](https://img.shields.io/badge/Warp-01A4FF?logo=warp&logoColor=fff) ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Oracle Cloud](https://custom-icon-badges.demolab.com/badge/Oracle%20Cloud-F80000?logo=oracle&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white) ![Xampp](https://img.shields.io/badge/Xampp-%23D97757.svg?style=flat&logo=xampp&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![PhpStorm](https://img.shields.io/badge/PhpStorm-%237F5AB6.svg?logo=phpstorm&logoColor=fff) ![Claude](https://img.shields.io/badge/Claude-%23D97757.svg?style=flat&logo=claude&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-2a1f4d?style=flat-square&logo=vitest&logoColor=c4b5fd) ![Playwright](https://img.shields.io/badge/Playwright-2a1f4d?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2M0YjVmZCI%2BPHBhdGggZD0iTTIzLjk5NiA3LjQ2MmMtLjA1Ni44MzctLjI1NyAyLjEzNS0uNzE2IDMuODUtLjk5NSAzLjcxNS00LjI3IDEwLjg3NC0xMC40MiA5LjIyNy02LjE1LTEuNjUtNS40MDctOS40ODctNC40MTItMTMuMjAxLjQ2LTEuNzE2LjkzNC0yLjk0IDEuMzA1LTMuNjk0LjQyLS44NTMuODQ2LS4yODkgMS44MTUuNTIzLjY4NC41NzMgMi40MSAxLjc5MSA1LjAxMSAyLjQ4OCAyLjYwMS42OTcgNC43MDYuNTA2IDUuNTgzLjM1MiAxLjI0NS0uMjE5IDEuODk3LS40OTQgMS44MzQuNDU1Wm0tOS44MDcgMy44NjNzLS4xMjctMS44MTktMS43NzMtMi4yODZjLTEuNjQ0LS40NjctMi42MTMgMS4wNC0yLjYxMyAxLjA0Wm00LjA1OCA0LjUzOS03Ljc2OS0yLjE3MnMuNDQ2IDIuMzA2IDMuMzM4IDMuMTUzYzIuODYyLjgzNiA0LjQzLS45OCA0LjQzLS45ODFabTIuNzAxLTIuNTFzLS4xMy0xLjgxOC0xLjc3My0yLjI4NmMtMS42NDQtLjQ2OS0yLjYxMiAxLjAzOC0yLjYxMiAxLjAzOFpNOC41NyAxOC4yM2MtNC43NDkgMS4yNzktNy4yNjEtNC4yMjQtOC4wMjEtNy4wOEMuMTk3IDkuODMxLjA0NCA4LjgzMi4wMDMgOC4xODhjLS4wNDctLjczLjQ1NS0uNTIgMS40MTUtLjM1NC42NzcuMTE4IDIuMy4yNjEgNC4zMDgtLjI4YTExLjI4IDExLjI4IDAgMCAwIDIuNDEtLjk1NmMtLjA1OC4xOTctLjExNC40LS4xNy42MS0uNDMzIDEuNjE4LS44MjcgNC4wNTUtLjYzMiA2LjQyNi0xLjk3Ni43MzItMi4yNjcgMi40MjMtMi4yNjcgMi40MjNsMi41MjQtLjcxNWMuMjI3IDEuMDAyLjYgMS45ODcgMS4xNSAyLjgzOGE1LjkxNCA1LjkxNCAwIDAgMS0uMTcxLjA0OVptLTQuMTg4LTYuMjk4YzEuMjY1LS4zMzMgMS4zNjMtMS42MzEgMS4zNjMtMS42MzFsLTMuMzc0Ljg4OHMuNzQ1IDEuMDc2IDIuMDEuNzQzWiIvPjwvc3ZnPg%3D%3D&logoColor=c4b5fd) ![Docker](https://img.shields.io/badge/Docker-2a1f4d?style=flat-square&logo=docker&logoColor=c4b5fd) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2a1f4d?style=flat-square&logo=githubactions&logoColor=c4b5fd) ![Oracle Cloud](https://custom-icon-badges.demolab.com/badge/Oracle%20Cloud-2a1f4d?style=flat-square&logo=oracle&logoColor=c4b5fd)
 
-![My languages](./profile/top-langs.svg)
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-2a1f4d?style=flat-square&logo=git&logoColor=c4b5fd) ![GitHub](https://img.shields.io/badge/GitHub-2a1f4d?style=flat-square&logo=github&logoColor=c4b5fd) ![Figma](https://img.shields.io/badge/Figma-2a1f4d?style=flat-square&logo=figma&logoColor=c4b5fd) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-2a1f4d?style=flat-square&logo=visualstudiocode&logoColor=c4b5fd) ![PhpStorm](https://img.shields.io/badge/PhpStorm-2a1f4d?style=flat-square&logo=phpstorm&logoColor=c4b5fd) ![Insomnia](https://img.shields.io/badge/Insomnia-2a1f4d?style=flat-square&logo=insomnia&logoColor=c4b5fd) ![Warp](https://img.shields.io/badge/Warp-2a1f4d?style=flat-square&logo=warp&logoColor=c4b5fd) ![XAMPP](https://img.shields.io/badge/XAMPP-2a1f4d?style=flat-square&logo=xampp&logoColor=c4b5fd) ![Claude](https://img.shields.io/badge/Claude-2a1f4d?style=flat-square&logo=claude&logoColor=c4b5fd)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg">
+  <img src="profile/top-langs-dark.svg" alt="Chart of my most used languages on GitHub">
+</picture>
