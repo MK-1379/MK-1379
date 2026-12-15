@@ -35,8 +35,8 @@
 
 <p>
   <img src="assets/tech/react.svg" alt="React" width="88">
-  <img src="assets/tech/typescript.svg" alt="TypeScript" width="88">
   <img src="assets/tech/vuedotjs.svg" alt="Vue.js" width="88">
+  <img src="assets/tech/typescript.svg" alt="TypeScript" width="88">
   <img src="assets/tech/javascript.svg" alt="JavaScript" width="88">
   <img src="assets/tech/tailwindcss.svg" alt="Tailwind" width="88">
   <img src="assets/tech/threedotjs.svg" alt="Three.js" width="88">
