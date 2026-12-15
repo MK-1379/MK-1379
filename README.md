@@ -21,6 +21,10 @@
 <p>
   <a href="https://lolstats-mk.duckdns.org"><img src="assets/lolstats.webp" alt="LoLStats summary page with my ranks, champion mastery and match history" width="100%"></a>
 </p>
+<p>
+  <a href="https://mk-1379.github.io/kumafy/"><img src="assets/kumafy.webp" alt="Kumafy playing the Piano, Electronic and Pop and Indie playlists" width="49%"></a>
+  <a href="https://mk-1379.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.webp"><img src="assets/portfolio-dark.webp" alt="My portfolio: name, role and the 3D desk" width="49%"></picture></a>
+</p>
 
 - **LoLStats** ([demo](https://lolstats-mk.duckdns.org) · [code](https://github.com/MK-1379/lol-stats)): React, TypeScript, Node.js, MySQL and Docker, synced with the Riot API every 30 minutes
 - **Kumafy** ([demo](https://mk-1379.github.io/kumafy/) · [code](https://github.com/MK-1379/kumafy)): JavaScript, Electron and the Web Audio API, for desktop and browser
