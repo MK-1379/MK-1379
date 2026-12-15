@@ -80,7 +80,15 @@
   <img src="assets/tech/claude.svg" alt="Claude" width="88">
 </p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg">
-  <img src="profile/top-langs-dark.svg" alt="Chart of my most used languages on GitHub">
+  <img src="profile/top-langs-dark.svg" alt="Chart of my most used languages on GitHub" width="600">
 </picture>
+</p>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="profile/contributions-light.svg">
+  <img src="profile/contributions-dark.svg" alt="Calendar of my GitHub contributions in the last year" width="100%">
+</picture>
+</p>
