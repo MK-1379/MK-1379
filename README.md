@@ -19,10 +19,7 @@
 ## Projects
 
 <p>
-  <a href="https://lolstats-mk.duckdns.org"><img src="assets/lolstats.webp" alt="LoLStats: League of Legends stats, match analysis and an AI coach" width="100%"></a>
-</p>
-<p>
-  <a href="https://mk-1379.github.io/kumafy/"><img src="assets/kumafy.webp" alt="Kumafy: music player with a live visualizer" width="50%"></a><a href="https://mk-1379.github.io"><img src="assets/portfolio.webp" alt="Portfolio: my site, with a 3D desk to explore" width="50%"></a>
+  <a href="https://lolstats-mk.duckdns.org"><img src="assets/lolstats.webp" alt="LoLStats summary page with my ranks, champion mastery and match history" width="100%"></a>
 </p>
 
 - **LoLStats** ([demo](https://lolstats-mk.duckdns.org) · [code](https://github.com/MK-1379/lol-stats)): React, TypeScript, Node.js, MySQL and Docker, synced with the Riot API every 30 minutes
