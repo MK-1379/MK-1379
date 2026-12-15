@@ -15,12 +15,20 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generar tarjeta de lenguajes
+      - name: Generar tarjeta de lenguajes (oscura)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&hide_border=true&theme=github_dark
-          path: profile/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=donut&hide_border=true&title_color=a78bfa&text_color=c9c5de&bg_color=00000000
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generar tarjeta de lenguajes (clara)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=donut&hide_border=true&title_color=6d28d9&text_color=3f3a5c&bg_color=00000000
+          path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit de las tarjetas
