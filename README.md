@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-2nd-year Web Application Development (DAW) student. I build modern, responsive and accessible interfaces with **React, TypeScript and Vue**, and connect them to a Node.js backend.
+2nd-year Web Application Development (DAW) student. I build modern, responsive and accessible interfaces with **React, TypeScript and Vue**, and connect them to a **Node.js** backend.
 
 - **Experience:** frontend internship at [Globant GUT](https://www.globant.com/es/gut-network) with Vue, TypeScript and Tailwind CSS
 - **Currently learning:** Next.js, Laravel and Angular
