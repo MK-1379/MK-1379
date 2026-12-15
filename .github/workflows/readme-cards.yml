@@ -31,6 +31,10 @@ jobs:
           path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generar calendario de contribuciones
+        continue-on-error: true   # si falla, se conserva la imagen anterior
+        run: node scripts/contributions.mjs ${{ github.repository_owner }}
+
       - name: Commit de las tarjetas
         run: |
           git config user.name "github-actions[bot]"
