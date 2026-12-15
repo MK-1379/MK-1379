@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Vue.js">
+  <rect x=".75" y=".75" width="86.5" height="86.5" rx="16" fill="#1d1636" stroke="#6d4bd0" stroke-opacity=".55" stroke-width="1.5"/>
+  <path transform="translate(24 14) scale(1.6667)" fill="#b79dfc" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
+  <text x="44" y="73" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#edebfa">Vue.js</text>
+</svg>
